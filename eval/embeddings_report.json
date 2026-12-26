@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-12T10:54:28",
+  "nb_passages": 4,
+  "nb_questions": 4,
+  "resultats": {
+    "sentence-transformers/all-MiniLM-L6-v2": {
+      "Recall@1": 1.0,
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "Precision@1": 1.0,
+      "Precision@3": 1.0,
+      "Precision@5": 0.8,
+      "MRR": 1.0,
+      "dimension": 384,
+      "temps_encodage_s": 4.4,
+      "ms_par_passage": 1099.34
+    },
+    "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2": {
+      "Recall@1": 1.0,
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "Precision@1": 1.0,
+      "Precision@3": 1.0,
+      "Precision@5": 0.8,
+      "MRR": 1.0,
+      "dimension": 384,
+      "temps_encodage_s": 15.33,
+      "ms_par_passage": 3833.08
+    },
+    "intfloat/multilingual-e5-small": {
+      "Recall@1": 1.0,
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "Precision@1": 1.0,
+      "Precision@3": 1.0,
+      "Precision@5": 0.8,
+      "MRR": 1.0,
+      "dimension": 384,
+      "temps_encodage_s": 2.79,
+      "ms_par_passage": 697.15
+    }
+  },
+  "meilleur_modele": "intfloat/multilingual-e5-small"
+}

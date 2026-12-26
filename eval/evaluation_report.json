@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-12T10:55:42",
+  "documents": [
+    "CV_Inas_Mourid_Equipiere111111111111.pdf"
+  ],
+  "modele_embedding": "intfloat/multilingual-e5-small",
+  "nb_questions_recherche": 4,
+  "recherche": {
+    "Sémantique seule": {
+      "Recall@1": 1.0,
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "Precision@1": 1.0,
+      "Precision@3": 1.0,
+      "Precision@5": 0.8,
+      "MRR": 1.0,
+      "temps_moyen_ms": 247.3
+    },
+    "BM25 seul": {
+      "Recall@1": 1.0,
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "Precision@1": 1.0,
+      "Precision@3": 1.0,
+      "Precision@5": 0.8,
+      "MRR": 1.0,
+      "temps_moyen_ms": 332.5
+    },
+    "Hybride (application)": {
+      "Recall@1": 1.0,
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "Precision@1": 1.0,
+      "Precision@3": 1.0,
+      "Precision@5": 0.8,
+      "MRR": 1.0,
+      "temps_moyen_ms": 239.4
+    }
+  },
+  "citations": {
+    "nb_questions": 4,
+    "Taux de réponse": 1.0,
+    "Validité des citations": 1.0,
+    "Précision des citations": 1.0,
+    "Taux de succès des citations": 1.0,
+    "Support sémantique des phrases citées": 1.0
+  },
+  "detail_citations": [
+    {
+      "question": "Quelle est la formation actuelle d'Inas Mourid et dans quelle école ?",
+      "repondu": true,
+      "nb_citations": 1,
+      "validite": 1.0,
+      "precision_citations": 1.0,
+      "succes_citation": 1.0,
+      "support": 1.0
+    },
+    {
+      "question": "Quelles qualités personnelles et professionnelles Inas met-elle en avant pour satisfaire le client ?",
+      "repondu": true,
+      "nb_citations": 4,
+      "validite": 1.0,
+      "precision_citations": 1.0,
+      "succes_citation": 1.0,
+      "support": 1.0
+    },
+    {
+      "question": "Où et quand Inas a-t-elle effectué son stage d'un mois mentionné dans ce passage ?",
+      "repondu": true,
+      "nb_citations": 1,
+      "validite": 1.0,
+      "precision_citations": 1.0,
+      "succes_citation": 1.0,
+      "support": 1.0
+    },
+    {
+      "question": "Quelles sont les langues maternelles d'Inas Mourid ?",
+      "repondu": true,
+      "nb_citations": 1,
+      "validite": 1.0,
+      "precision_citations": 1.0,
+      "succes_citation": 1.0,
+      "support": 1.0
+    }
+  ]
+}
